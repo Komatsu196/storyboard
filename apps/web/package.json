@@ -26,8 +26,8 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.4.5",
-		"@cloudflare/vite-plugin": "^1.54.0",
-		"@cloudflare/vitest-plugin": "^1.1.0",
+		"@cloudflare/vite-plugin": "^1.72.2",
+		"@cloudflare/vitest-plugin": "^1.11.3",
 		"@tailwindcss/vite": "^4.1.18",
 		"@tanstack/router-plugin": "^1.168.0",
 		"@types/react": "^19.2.0",
@@ -38,6 +38,6 @@
 		"typescript": "^6.0.2",
 		"vite": "^8.0.0",
 		"vitest": "^4.1.0",
-		"wrangler": "^4.131.0"
+		"wrangler": "^4.173.1"
 	}
 }
