@@ -16,7 +16,7 @@ export default defineConfig(async () => {
 		plugins: [
 			cloudflareTest({
 				miniflare: {
-					compatibilityDate: "2026-12-01",
+					compatibilityDate: "2026-12-17",
 					d1Databases: { DB: "storyboard-test" },
 					bindings: {
 						TEST_MIGRATIONS: migrations,
